@@ -6,9 +6,10 @@
       { label: "Home", href: "index.html", icon: "home" }
     ]},
     { group: "Experience", items: [
-      { label: "Engineering Intern", href: "experience/sepro.html", icon: "briefcase" }
+      { label: "Sepro America", href: "experience/sepro.html", icon: "briefcase" }
     ]},
     { group: "Projects", items: [
+      { label: "Hand Tremor Mouse", href: "projects/tremor-mouse.html", icon: "mouse" },
       { label: "Phone Deterrent Device", href: "projects/phone-deterrent.html", icon: "phone" },
       { label: "Structural Bracket", href: "projects/bracket.html", icon: "bracket" },
       { label: "Galaxy Blitz", href: "projects/galaxy-blitz.html", icon: "game" },
@@ -20,6 +21,7 @@
   ];
 
   var icons = {
+    mouse: '<rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 7v4"/>',
     home: '<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
     briefcase: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>',
     phone: '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
