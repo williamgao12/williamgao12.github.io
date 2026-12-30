@@ -265,5 +265,5 @@ section:has(.pager) { padding: 22px 32px; }
 
 /* Push a single photo down a bit next to its text (desktop only) */
 @media (min-width: 761px) {
-  .nudge-down { margin-top: 40px; }
+  .nudge-down { margin-top: 500px; }
 }
