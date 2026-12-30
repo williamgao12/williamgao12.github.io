@@ -263,7 +263,5 @@ section:has(.pager) { padding: 22px 32px; }
 .split .fig img { width: auto; max-width: 100%; height: auto; max-height: 520px; }
 
 
-/* Push a single photo down a bit next to its text (desktop only) */
-@media (min-width: 761px) {
-  .nudge-down { margin-top: 500px; }
-}
+/* Shift which part of a cropped photo shows inside its frame */
+.nudge-down img { object-position: center 30%; }
